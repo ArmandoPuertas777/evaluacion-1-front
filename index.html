@@ -5,100 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mi Sitio Web</title>
   <link rel="stylesheet" href="style.css">
-  <style>
-    /* Paleta de colores monocromática */
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f4f4f4; /* Fondo claro */
-      color: #333; /* Texto oscuro */
-    }
-
-    header {
-      background-color: #333; /* Fondo oscuro */
-      color: #fff; /* Texto claro */
-      padding: 20px;
-    }
-
-    header h1 {
-      margin: 10px 0;
-    }
-
-    header p {
-      margin: 0;
-    }
-
-    header img {
-      height: 50px;
-    }
-
-    form input[type="text"] {
-      border: 1px solid #ccc;
-      border-radius: 4px;
-      padding: 5px;
-    }
-
-    form button {
-      background-color: #555; /* Botón oscuro */
-      color: #fff;
-      border: none;
-      border-radius: 4px;
-      padding: 5px 10px;
-      cursor: pointer;
-    }
-
-    form button:hover {
-      background-color: #444; /* Botón más oscuro al pasar el cursor */
-    }
-
-    main section {
-      padding: 20px;
-      margin: 20px auto;
-      max-width: 1200px;
-      background-color: #fff; /* Fondo blanco para secciones */
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    }
-
-    footer {
-      background-color: #333; /* Fondo oscuro */
-      color: #fff; /* Texto claro */
-      text-align: center;
-      padding: 10px 0;
-      margin-top: 20px;
-    }
-
-    footer p {
-      margin: 0;
-    }
-  </style>
 </head>
 <body>
   <header>
-    <div style="display: flex; align-items: center; justify-content: space-between;">
-      <!-- Logotipo -->
-      <img src="logo.png" alt="Logotipo de la tienda tecnológica">
-      
+    <div class="header-container">
+      <h1>Bienvenido a Mi Sitio Web</h1>
+      <p>Explora nuestra colección de productos tecnológicos.</p>
+      <!-- Botón de soporte -->
+      <button class="support-button">Soporte</button>
       <!-- Barra de búsqueda -->
-      <form action="#" method="get" style="flex-grow: 1; margin-left: 20px;">
-        <input type="text" name="search" placeholder="Buscar productos..." style="width: 100%;">
+      <form class="search-bar" action="#" method="get">
+        <input type="text" name="search" placeholder="Buscar productos...">
         <button type="submit">Buscar</button>
       </form>
     </div>
-    <h1>Bienvenido a mi sitio web</h1>
-    <p>Este proyecto se utilizará para practicar Git y GitHub.</p>
   </header>
 
   <main>
     <!-- Imagen protagonista -->
-    <section>
-      <img src="imagen-protagonista.jpg" alt="Imagen protagonista" style="width: 100%; height: auto; border-radius: 8px;">
+    <section class="imagen-protagonista">
+      <img src="imagen-protagonista.jpg" alt="Imagen protagonista">
+      <button class="filter-button">Filtrar productos</button>
     </section>
 
-    <section>
-      <h2>Sobre este proyecto</h2>
-      <p>Este es un sitio web básico creado con HTML y CSS.</p>
+    <!-- Galería de imágenes -->
+    <section class="galeria">
+      <h2>Galería de Productos</h2>
+      <div class="image-gallery">
+        <div>
+          <img src="producto1.jpg" alt="Producto 1">
+          <p>Teléfono inteligente de última generación con cámara de alta resolución.</p>
+        </div>
+        <div>
+          <img src="producto2.jpg" alt="Producto 2">
+          <p>Auriculares inalámbricos con cancelación de ruido.</p>
+        </div>
+        <div>
+          <img src="producto3.jpg" alt="Producto 3">
+          <p>Reloj inteligente con monitoreo de salud y fitness.</p>
+        </div>
+        <div>
+          <img src="producto4.jpg" alt="Producto 4">
+          <p>Tablet de alto rendimiento ideal para trabajo y entretenimiento.</p>
+        </div>
+      </div>
     </section>
   </main>
 

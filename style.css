@@ -1,18 +1,125 @@
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    color: #222;
-    margin: 0;
-    padding: 0;
-  }
-  
-  header {
-    background-color: #0d6efd;
-    color: white;
-    padding: 30px;
-    text-align: center;
-  }
-  
-  main {
-    padding: 20px;
-  }
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #0d6efd;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  position: relative;
+}
+
+header .header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header .support-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+header .support-button:hover {
+  background-color: #e64a19;
+}
+
+header .search-bar {
+  margin-top: 20px;
+}
+
+header .search-bar input {
+  padding: 10px;
+  width: 70%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+header .search-bar button {
+  padding: 10px 20px;
+  background-color: #0b5ed7;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+header .search-bar button:hover {
+  background-color: #084298;
+}
+
+main {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Imagen protagonista */
+.imagen-protagonista {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.imagen-protagonista img {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.filter-button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.filter-button:hover {
+  background-color: #0b5ed7;
+}
+
+/* Galería de imágenes */
+.galeria {
+  margin-top: 20px;
+}
+
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.image-gallery img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.image-gallery p {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Footer */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 40px;
+}

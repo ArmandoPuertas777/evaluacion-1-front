@@ -1,3 +1,7 @@
-|1.- se le agrega un buscador en la parte superior de la pagina y se añade una imagen estrella del producto estrella (hubo errores visuales)
+|1.- agrega una barra de busqueda en la parte superior de la pagina y una imagen estrella para el producto mas reciente (hubo errores visuales).
 
-2.-se arregla el error visual y añadiendo un pie de pagina junto a una paleta de colores monocromatico.
+2.-arregla el error visual, añade un pie de pagina y añade una paleta de colores monocromatica.
+
+3.- arregla el sitio web ya que esta todo muy desordenado.
+
+4.- elimina la seccion de "contactanos" y agrega boton de soporte en la parte superior de la pagina y agrega boton de barra de busqueda y ordena las imagenes
