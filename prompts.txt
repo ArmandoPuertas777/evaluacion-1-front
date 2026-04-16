@@ -5,3 +5,5 @@
 3.- arregla el sitio web ya que esta todo muy desordenado.
 
 4.- elimina la seccion de "contactanos" y agrega boton de soporte en la parte superior de la pagina y agrega boton de barra de busqueda y ordena las imagenes
+
+5.- vuelve a integrar la paleta de colores monocromatico y haz mas elegante la pagina algo parecido a apple
